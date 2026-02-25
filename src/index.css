@@ -1,0 +1,12 @@
+:root {
+    --red: var(#db4444);
+    --grey-l: var(#f5f5f5);
+    --grey-d: var(#b1b1b1);
+    --green: var(#00ff64);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}

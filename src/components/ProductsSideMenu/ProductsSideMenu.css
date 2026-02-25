@@ -1,0 +1,33 @@
+.ProductsSideMenu__main_div {
+  width: 30%;
+  background-color: white;
+  padding-left: 10%;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-right: 1px solid rgba(128, 128, 128, 0.521);
+}
+
+.ProductsSideMenu__main_div p {
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: space-between;
+  padding-right: 10px;
+}
+
+.ProductsSideMenu__main_div p:hover {
+  cursor: pointer;
+}
+
+.ProductsSideMenu__main_div p img {
+  width: 20px;
+  transform: rotate(-90deg);
+  filter: invert();
+  transition: all .2s ease;
+}
+
+.ProductsSideMenu__main_div p img:hover {
+  transform: rotate(0deg);
+}

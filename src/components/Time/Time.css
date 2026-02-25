@@ -1,0 +1,25 @@
+.Time__time {
+  display: flex;
+  flex-direction: row;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Time__time div {
+  display: flex;
+  flex-direction: column;
+}
+
+.Time__time div:nth-child(even) {
+  color: #db4444;
+  font-size: 2rem;
+  padding: 10px 10px 0 10px;
+}
+
+.Time__time div p:first-child {
+  font-size: 1rem;
+}
+
+.Time__time div p:last-child {
+  font-size: 1.5rem;
+  font-weight: bold;
+}

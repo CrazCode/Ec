@@ -1,0 +1,83 @@
+.main {
+  display: flex;
+  flex-direction: row;
+  width: 80%;
+  margin-left: 10%;
+  background-color: black;
+  padding: 60px 50px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 160px;
+}
+
+.main > div:first-child {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 10%;
+}
+
+.main > div:first-child > p {
+  color: #00ff64;
+}
+
+.main > div:first-child h1 {
+  color: white;
+}
+
+.time {
+  display: flex;
+  flex-direction: row;
+  gap: 5%;
+}
+
+.time div {
+  background-color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  place-content: center;
+  place-items: center;
+  font-size: 1rem;
+}
+
+.time div span {
+  font-weight: 500;
+  font-size: .6rem;
+}
+
+.main > div:first-child button {
+  background-color: #00ff64;
+  color: white;
+  font-size: 1rem;
+  font-weight: bolder;
+  width: 35%;
+  border-radius: 5px;
+  padding: 20px;
+  border: none;
+}
+
+.main > div:last-child {
+  width: 50%;
+  height: 100%;
+  position: relative;
+}
+
+.main > div:last-child img {
+  position: relative;
+  z-index: 1;
+}
+
+.radial_bkgrnd {
+  position: absolute;
+  background: radial-gradient(circle, white 0%, transparent 70%);
+  border-radius: 50%;
+  width: 600px;
+  height: 600px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}

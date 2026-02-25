@@ -1,0 +1,45 @@
+.top {
+  display: flex;
+  flex-direction: row;
+  padding: 50px;
+  justify-content: space-between;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.top p {
+  font-size: .9rem;
+}
+
+.exclusive, .support, .account, .quick_link, .download_app {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.exclusive form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exclusive form input {
+  border: 1px solid white;
+  background-color: black;
+  border-radius: 5px;
+  width: 100%;
+  padding: 10px;
+  color: white;
+}
+
+.exclusive form img {
+  width: 20px;
+  margin-left: -30px;
+}
+
+
+.bottom {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}

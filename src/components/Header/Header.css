@@ -1,0 +1,237 @@
+.Header__main_div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/* top_div */
+.Header__top_div {
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: .6rem;
+    font-weight: lighter;
+    justify-content: space-around;
+    padding: 8px 20%;
+}
+
+.Header__top_div p {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+
+.Header__top_div p span {
+    font-weight: bold;
+    font-size: .65rem;
+    text-decoration: underline;
+}
+
+.Header__top_div p span:hover {
+    cursor: pointer;
+}
+
+/* lang_div */
+.Header__lang_div {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    position: relative;
+}
+
+.Header__lang_div img {
+    width: 13px;
+}
+
+.Header__lang_div img:hover {
+    cursor: pointer;
+}
+
+.Header__lang_div div {
+    position: absolute;
+    top: 180%;
+    right: -5%;
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    background-color: black;
+    border: 1px solid white;
+    z-index: 2;
+}
+
+.Header__lang_div div p {
+    padding: 10px 20px;
+    border: 1px solid white;
+    transition: all .2s ease-in-out;
+}
+
+.Header__lang_div div p:hover {
+    cursor: pointer;
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+}
+
+/* bottom_div */
+.Header__bottom_div {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid gray;
+    position: relative;
+}
+
+.Header__bottom_div nav {
+    width: 40%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: end;
+    padding-bottom: 15px;
+    gap: 8%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Header__search_bar {
+    width: 20%;
+    display: flex;
+    align-items: center;
+}
+
+.Header__search_bar input {
+    width: 100%;
+    height: 70%;
+    border: none;
+    background-color: rgb(234, 234, 234);
+    padding: 10px;
+    border-radius: 5px;
+    margin-right: -30px;
+}
+
+.Header__search_bar input:placeholder-shown {
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 25px;
+}
+
+.Header__search_bar img {
+    width: 25px;
+    padding-right: 5px;
+    transition: all .2s ease-in-out;
+}
+
+.Header__search_bar img:hover {
+    cursor: pointer;
+    position: relative;
+    width: 30px;
+}
+
+.Header__wishlist {
+    width: 5%;
+    display: flex;
+    justify-content: center;
+}
+
+.Header__cart {
+    width: 10%;
+    display: flex;
+    justify-content: start;
+}
+
+.Header__wishlist img {
+    width: 25px;
+    color: gray;
+    transition: all .2s ease-in-out;
+    padding-top: 20px;
+}
+
+.Header__cart img {
+    width: 25px;
+    color: gray;
+    transition: all .2s ease-in-out;
+    padding-top: 20px;
+}
+
+.Header__wishlist img:hover {
+    cursor: pointer;
+    position: relative;
+    width: 30px;
+}
+
+.Header__cart img:hover {
+    cursor: pointer;
+    position: relative;
+    width: 30px;
+}
+
+.Header__user {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    place-content: center;
+    place-items: center;
+    position: absolute;
+    right: 30px;
+    top: 30px;
+    border: 3px solid gray;
+}
+
+.Header__user img {
+    width: 30px;
+    height: 30px;
+    filter: invert();
+}
+
+.Header__user img:hover {
+    cursor: pointer;
+}
+
+/* User Menu */
+.Header__userMenu {
+    background-color: rgba(150,150,150,0.5);
+    position: absolute;
+    border-radius: 5px;
+    right: -20%;
+    top: 150%;
+    z-index: 2;
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    font-family: Arial;
+    gap: 10px;
+}
+
+.Header__userMenu div {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    place-items: center;
+    padding: 0 10px;
+    transition: all .2s ease-in-out;
+}
+
+.Header__userMenu div:hover {
+    cursor: pointer;
+    color: black;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.Header__userMenu div img {
+    width: 30px;
+    height: 30px;
+}
+
+.Header__userMenu div p {
+    display: block;
+    padding: 10px;
+    width: 200px;
+}

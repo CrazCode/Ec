@@ -1,0 +1,116 @@
+.ImageSlider__container {
+  width: 70%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.ImageSlider__slider {
+  width: 85%;
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-left: -70px;
+}
+
+.ImageSlider__info {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  padding: 50px;
+  gap: 20px;
+  position: relative;
+}
+
+.ImageSlider__iphone_icon {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  font-size: small;
+  font-weight: 100;
+}
+
+.ImageSlider__iphone_icon p {
+  padding-top: 25px;
+}
+
+.ImageSlider__iphone_icon img {
+  width: 50px;
+  filter: invert();
+}
+
+.ImageSlider__info h1 {
+  font-weight: 600;
+}
+
+.ImageSlider__slider > img {
+  width: 50%;
+}
+
+.ImageSlider__shop_now {
+  font-weight: 100;
+  text-decoration: underline;
+  text-underline-offset: 7px;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  transition: all .2s ease-in-out;
+}
+
+.ImageSlider__shop_now:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.ImageSlider__shop_now img {
+  width: 30px;
+  transition: all .2s ease-in-out;
+}
+
+.ImageSlider__shop_now img:hover {
+  transform: rotate(90deg);
+}
+
+.ImageSlider__dots {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  position: absolute;
+  bottom: 15%;
+  left: 50%;
+  transform: translateX(calc(-50% - 30px));
+  gap: 20px;
+}
+
+.ImageSlider__dots_inactive {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: gray;
+  border: 2px solid black;
+  outline: none;
+  transition: all .2s ease;
+}
+
+.ImageSlider__dots div:hover {
+  cursor: pointer;
+  transform: scale(1.5);
+  background-color: #de7070;
+}
+
+.ImageSlider__dots_active {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #df4343;
+  border: 2px solid black;
+  outline: 2px solid white;
+  transition: all .2s ease;
+}

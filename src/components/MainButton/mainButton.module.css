@@ -1,0 +1,13 @@
+.main_button {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  background-color: #db4444;
+  padding: 20px 80px;
+  border-radius: 5px;
+  width: fit-content;
+  margin: auto;
+}
+
+.main_button:hover {
+  cursor: pointer;
+}

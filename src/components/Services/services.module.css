@@ -1,0 +1,18 @@
+.services {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  place-items: center;
+  gap: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.services img {
+  width: 90px;
+  margin-bottom: 20px;
+}
+
+.services p {
+  font-size: larger;
+}

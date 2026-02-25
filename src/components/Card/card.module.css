@@ -1,0 +1,136 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 275px;
+  position: relative;
+}
+
+.card > div:first-child {
+  background-color: #f5f5f5;
+  border-radius: 5px;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.card > div:first-child > img:first-child {
+  margin: 50px;
+}
+
+.card > div:first-child {
+  position: relative;
+}
+
+.discount, .add_to_cart, .card > div:first-child > img:not(img:first-child) {
+  position: absolute;
+}
+
+.discount {
+  background-color: #db4444;
+  border-radius: 5px;
+  top: 10px;
+  left: 10px;
+  color: white;
+  padding: 5px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: .8rem;
+}
+
+.no_discount {
+  display: none;
+}
+
+.card > div:first-child > img:not(img:first-child) {
+  background-color: white;
+  border-radius: 50%;
+  right: 10px;
+  width: 40px;
+  height: 40px;
+  padding: 5px;
+  transition: all .2s ease-in-out;
+}
+
+.card > div:first-child > img:not(img:first-child):hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  background-color: #f0d0d0;
+}
+
+.card > div:first-child > img:nth-child(4) {
+  top: 60px;
+}
+
+.card > div:first-child > img:nth-child(3) {
+  top: 10px;
+}
+
+.add_to_cart {
+  background-color: black;
+  color: white;
+  text-align: center;
+  vertical-align: middle;
+  bottom: -40px;
+  width: 100%;
+  height: 35px;
+  padding-top: 7px;
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 0 0 5px 5px;
+  transition: all .2s ease-in-out;
+}
+
+.card > div:first-child:hover .add_to_cart {
+  cursor: pointer;
+  bottom: 0;
+}
+
+.card > div:nth-child(2) {
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.card > div:nth-child(2) > h1 {
+  font-size: 1rem;
+}
+
+.card > div:nth-child(2) > p {
+  color: #db4444;
+  font-size: 1rem;
+}
+
+.card > div:nth-child(2) > p > span {
+  color: gray;
+  text-decoration: line-through;
+  margin-left: 5px;
+}
+
+.card > div:nth-child(2) > div > p {
+  color: gray;
+}
+
+.color_dots {
+  width: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  gap: 10px;
+}
+
+.color_dots > div {
+  width: 16px;
+  height: 16px;
+  background-color: #db4444;
+  border-radius: 50%;
+}
+
+.color_dots > div:hover {
+  cursor: pointer;
+}
+
+.color_dots > div:first-child {
+  border: 2px solid white;
+  outline: 2px solid black;
+}

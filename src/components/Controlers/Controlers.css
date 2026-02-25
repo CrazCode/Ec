@@ -1,0 +1,29 @@
+.Controlers__controlers {
+  display: flex;
+  gap: 10px;
+  margin-right: 8.5%;
+}
+
+.Controlers__controlers div {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  background-color: #f5f5f5;
+  border-radius: 50%;
+  transition: all .2s ease;
+}
+
+.Controlers__controlers img {
+  width: 25px;
+  filter: invert();
+}
+
+.Controlers__controlers div:first-child img {
+  transform: rotate(180deg);
+}
+
+.Controlers__controlers div:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
